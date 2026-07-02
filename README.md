@@ -37,7 +37,7 @@ print(me.say_hi())
 
 ### 🤖 About Me
 
-- 🎓 Pursuing my **Master of Computer Applications (MCA)** at Sastra Deemed University
+- 🎓 Completed my **Master of Computer Applications (MCA)** at Sastra Deemed University
 - 💻 Currently interning as a **Full Stack Developer** at **Dr. Reddy's Foundation (GrowTech)**, working with the **MERN Stack**
 - 🌱 Passionate about **Machine Learning** and **Explainable AI (XAI)** — I like models that don't just predict, but *explain*
 - 🌾 Built an ML-based **crop yield prediction & recommendation system** using LIME for interpretability
